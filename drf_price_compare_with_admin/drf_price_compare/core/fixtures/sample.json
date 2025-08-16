@@ -1,0 +1,103 @@
+[
+  {
+    "model": "core.product",
+    "pk": 1,
+    "fields": {
+      "name": "Riz parfumé 5kg",
+      "brand": "Royal",
+      "gtin": ""
+    }
+  },
+  {
+    "model": "core.product",
+    "pk": 2,
+    "fields": {
+      "name": "Huile végétale 1L",
+      "brand": "SunuOil",
+      "gtin": ""
+    }
+  },
+  {
+    "model": "core.store",
+    "pk": 1,
+    "fields": {
+      "name": "SuperMart",
+      "city": "Abidjan",
+      "lat": 5.34,
+      "lon": -4.03,
+      "name_normalized": "supermart"
+    }
+  },
+  {
+    "model": "core.store",
+    "pk": 2,
+    "fields": {
+      "name": "MarketPlus",
+      "city": "Abidjan",
+      "lat": 5.35,
+      "lon": -4.02,
+      "name_normalized": "marketplus"
+    }
+  },
+  {
+    "model": "core.store",
+    "pk": 3,
+    "fields": {
+      "name": "PromoShop",
+      "city": "Yopougon",
+      "lat": 5.31,
+      "lon": -4.08,
+      "name_normalized": "promoshop"
+    }
+  },
+  {
+    "model": "core.offer",
+    "pk": 1,
+    "fields": {
+      "product": 1,
+      "store": 1,
+      "price": "5500.00",
+      "currency": "XOF"
+    }
+  },
+  {
+    "model": "core.offer",
+    "pk": 2,
+    "fields": {
+      "product": 1,
+      "store": 2,
+      "price": "5300.00",
+      "currency": "XOF"
+    }
+  },
+  {
+    "model": "core.offer",
+    "pk": 3,
+    "fields": {
+      "product": 1,
+      "store": 3,
+      "price": "5450.00",
+      "currency": "XOF"
+    }
+  },
+  {
+    "model": "core.offer",
+    "pk": 4,
+    "fields": {
+      "product": 2,
+      "store": 1,
+      "price": "1200.00",
+      "currency": "XOF"
+    }
+  },
+  {
+    "model": "core.offer",
+    "pk": 5,
+    "fields": {
+      "product": 2,
+      "store": 2,
+      "price": "1100.00",
+      "currency": "XOF"
+    }
+  }
+]

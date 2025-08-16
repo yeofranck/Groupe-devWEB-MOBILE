@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.btn { @apply inline-flex items-center justify-center px-4 py-2 rounded-xl font-medium transition; }
+.btn-primary { @apply btn text-white bg-blue-600 hover:bg-blue-700; }
+.btn-outline { @apply btn border border-gray-300 hover:bg-gray-100; }
+.input { @apply w-full rounded-xl border border-gray-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-white; }
+.label { @apply text-sm font-medium text-gray-600; }
+.aspect-4-3 { position: relative; padding-top: calc(3/4*100%); }
+.aspect-4-3 > * { position: absolute; inset: 0; }
